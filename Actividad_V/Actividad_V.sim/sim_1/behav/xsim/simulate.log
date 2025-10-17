@@ -1,0 +1,3 @@
+Time resolution is 1 ps
+$finish called at time : 195000200 ns : File "C:/Users/zayam/barbosa/Actividad_V/Actividad_V.srcs/sim_1/new/tb_integracion.sv" Line 51
+INFO: xsimkernel Simulation Memory Usage: 18436 KB (Peak: 18436 KB), Simulation CPU Usage: 10953 ms
